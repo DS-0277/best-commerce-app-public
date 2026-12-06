@@ -14,6 +14,8 @@ I am the sole developer of Best Commerce. I designed, implemented, tested, docum
 
 During this progress period, I focused on refining the platform’s business logic, visual layout, and overall user experience. My work included:
 
+- Added a customer wishlist shared across web and mobile, with product saving and removal.
+
 - Refined the web storefront layout and visual design.
 - Improved product catalog presentation, category filtering, search, and pagination.
 - Refined product and category imagery across the web and mobile experiences.
