@@ -6,6 +6,7 @@ BestCommerceApp is a learning project for a single-store e-commerce platform wit
 
 - Customers can create an account, sign in, browse products, view product details, and manage a shopping cart.
 - Customers can complete checkout with a mock payment flow, manage account information and saved addresses, and review order history.
+- Signed-in customers can save products to a personal wishlist on web or mobile and remove saved products later.
 - Administrators can manage products, categories, inventory, and order operations through protected administration tools.
 - The platform is designed around one shared API so web and mobile clients use consistent customer, catalog, cart, checkout, and order behavior.
 
